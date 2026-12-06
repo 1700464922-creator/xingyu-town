@@ -1,0 +1,13 @@
+{
+  "name": "xingyu-town",
+  "version": "1.0.0",
+  "private": true,
+  "description": "星语小镇 · 星座与八字主题的 3D 多人小镇",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,23 @@
+# 依赖与构建
+node_modules/
+package-lock.json
+
+# 不用上传的素材
+models/
+assets_raw/
+tools/
+
+# 临时文件
+_bak*.html
+_*.mjs
+_*.cjs
+_*.py
+_*.json
+_*.txt
+_*.png
+_*.log
+_lt*.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
